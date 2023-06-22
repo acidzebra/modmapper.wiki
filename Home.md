@@ -7,7 +7,7 @@ FEATURES
 - pull metadata from nexus or mo2 or any source which has it
 - add NPC data for cells? Who is where and what mod alters them?
 - link up doors? Doors are weird in MW.
-- some sort of autoloader for Nexus that parses newly published mods and adds if exterior/interior cells found
+- some sort of autoloader for Nexus that parses newly published mods, downloads if esp/esm/omwaddon, unzips in temp folder, and add to modmapper if exterior/interior cells found (but should probably exclude starwind mods? Or have a separate "I'm running starwind" mode)
 
 FIXES/POLISH
 - add some more info for exterior cells, name/region if available (kind of forgot to do this)
@@ -15,5 +15,7 @@ FIXES/POLISH
 - make the "jump to cell X" feature work reliably and center the cell in the viewport (not sure if possible with how it's built or at all)
 - make the HTML pass validation (because it would amuse me)
 - maybe generate an about section while building the pages
+- cycle through NPCs and place them in their respective cells? May increase filesize and generation time by a lot
+
 
 
