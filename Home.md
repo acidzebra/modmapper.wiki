@@ -10,6 +10,7 @@ FEATURES
 - some sort of autoloader for Nexus that parses newly published mods, downloads if esp/esm/omwaddon, unzips in temp folder, and add to modmapper if exterior/interior cells found (but should probably exclude starwind mods? Or have a separate "I'm running starwind" mode)
 
 FIXES/POLISH
+- configurable cutoff for tooltips, the main map is getting out of hand in places
 - add some more info for exterior cells, name/region if available (kind of forgot to do this)
 - slim down the HTML output by moving some hardcoding (blank/blue cells) to CSS
 - make the "jump to cell X" feature work reliably and center the cell in the viewport (not sure if possible with how it's built or at all)
