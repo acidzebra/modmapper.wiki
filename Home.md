@@ -8,12 +8,12 @@ FEATURES
 - add NPC data for cells? Who is where and what mod alters them?
 - link up doors? Doors are weird in MW.
 - some sort of autoloader for Nexus that parses newly published mods and adds if exterior/interior cells found
-- maybe generate an about section while building the pages
 
 FIXES/POLISH
 - add some more info for exterior cells, name/region if available (kind of forgot to do this)
 - slim down the HTML output by moving some hardcoding (blank/blue cells) to CSS
 - make the "jump to cell X" feature work reliably and center the cell in the viewport (not sure if possible with how it's built or at all)
 - make the HTML pass validation (because it would amuse me)
+- maybe generate an about section while building the pages
 
 
