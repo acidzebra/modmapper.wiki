@@ -10,6 +10,8 @@ FEATURES
 - some sort of autoloader for Nexus that parses newly published mods, downloads if esp/esm/omwaddon, unzips in temp folder, and add to modmapper if exterior/interior cells found (but should probably exclude starwind mods? Or have a separate "I'm running starwind" mode)
 
 FIXES/POLISH
+- mods with a comma in the name seem to break something in the building of the cell pages (split in two names)
+- ability to filter out undesirable esm/esp names containing ~ or 000 or backup etc
 - configurable cutoff for tooltips, the main map is getting out of hand in places
 - add some more info for exterior cells, name/region if available (kind of forgot to do this)
 - slim down the HTML output by moving some hardcoding (blank/blue cells) to CSS
